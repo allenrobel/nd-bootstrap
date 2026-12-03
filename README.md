@@ -6,6 +6,8 @@ Bootstrap a Nexus Dashboard Node.
 
 - Supports IPv4 connectivity to Nexus Dashboard and ready for IPv6 if/when ND bootstrap supports it.
 - Verified to work with Nexus Dashboard versions
+  - 4.4.1.93 (development image)
+  - 4.3.1.175
   - 4.2.1 (latest GA image)
   - 4.1(1)g
   - 3.2(2)m

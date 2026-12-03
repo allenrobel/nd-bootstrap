@@ -223,6 +223,7 @@ class NdBootstrap:
         - ND 4.3(1) (e.g. 4.3.1.75) uses the NTP verification endpoint
           (/v2/bootstrap/verifyntp). Note: 4.3.1.75 reports info "Valid" (capitalized),
           which NdNtpServersValidate handles case-insensitively.
+        - ND 4.4(1) (verified on 4.4.1.93) uses the same NTP verification endpoint as ND 4.3(1).
         - Any other / unrecognized version defaults to NTP verification, with a warning.
         """
         method_name: str = inspect.stack()[0][3]
@@ -234,7 +235,7 @@ class NdBootstrap:
             msg = f"{self.class_name}.{method_name}: "
             msg += f"ND {firmware_version}: using remote-services (DNS + NTP) pre-flight validation."
             print(msg)
-        elif firmware_version.startswith("4.3."):
+        elif firmware_version.startswith(("4.3.", "4.4.")):
             validator = NdNtpServersValidate()
             msg = f"{self.class_name}.{method_name}: "
             msg += f"ND {firmware_version}: using NTP pre-flight validation."
