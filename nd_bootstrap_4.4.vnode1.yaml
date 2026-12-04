@@ -4,7 +4,7 @@ clusterConfig:
     servers:
       - host: 10.10.20.7
         prefer: true
-  name: ND-4-4-1-93-c1
+  name: ND-4-4-c1
   deploymentScaleProfile: {}
   persona: LAN
 #  searchDomains:
@@ -29,7 +29,7 @@ clusterConfig:
         - 10.10.20.62
   deploymentMode: ndfc
 nodes:
-  - hostName: ND-4-4-1-93-c1n1
+  - hostName: ND-4-4-c1n1
     clusterLeader: true
     role: Master
     self: true
