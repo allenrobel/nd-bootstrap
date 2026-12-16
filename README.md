@@ -8,6 +8,7 @@ Bootstrap a Nexus Dashboard Node.
 - Verified to work with Nexus Dashboard versions
   - 4.4.1 development builds (first verified on 4.4.1.93). These cannot be upgraded in place, so one build-neutral config,
     `nd_bootstrap_4.4.vnode1.yaml`, is reused for every build
+  - 4.3.1.185 (data network on 192.168.14.0/24, gateway 192.168.14.2)
   - 4.3.1.175
   - 4.2.1 (latest GA image)
   - 4.1(1)g
